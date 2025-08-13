@@ -62,3 +62,54 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+
+
+
+
+# Online Book Store
+
+A Laravel-based Online Book Store application with admin panel, local book management, and integration with Google Books API.
+
+---
+
+## Features
+
+### Public
+- Browse available books.
+- Filter books by category.
+- Search books using Google Books API.
+
+### Admin
+- Admin login/logout.
+- Manage books (create, read, update, delete).
+- Upload book cover images.
+- Manage categories.
+
+---
+
+## Requirements
+
+- PHP >= 7.4
+- Composer
+- Laravel 11
+- MySQL or any supported database
+- Node.js & npm (optional for frontend assets)
+- XAMPP or other local server
+
+---
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/bookstore.git
+cd bookstore
+
+## Install dependencies:
+
+composer install
+npm install
+npm run dev
